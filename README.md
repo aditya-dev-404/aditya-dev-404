@@ -10,7 +10,7 @@
 
 <img src="t_projects.svg" alt="Featured Projects" />
 
-<a href="https://github.com/aditya-dev-404/FaceCheck-in"><img src="assets/p_facecheckin.svg" alt="FaceCheck-in" width="49%" /></a><a href="https://github.com/aditya-dev-404/SuperMarket"><img src="p_supermarket.svg" alt="SuperMarket" width="49%" /></a>
+<a href="https://github.com/aditya-dev-404/FaceCheck-in"><img src="p_facecheckin.svg" alt="FaceCheck-in" width="49%" /></a><a href="https://github.com/aditya-dev-404/SuperMarket"><img src="p_supermarket.svg" alt="SuperMarket" width="49%" /></a>
 <a href="https://github.com/aditya-dev-404/Nexify"><img src="p_nexify.svg" alt="Nexify" width="49%" /></a><a href="https://itsadityakt.netlify.app/"><img src="p_portfolio.svg" alt="Portfolio" width="49%" /></a>
 
 <img src="t_stats.svg" alt="GitHub Stats" />
