@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Aditya Kumar - Full-Stack Developer" width="100%" />
+<img src="header.svg" alt="Aditya Kumar - Full-Stack Developer" width="100%" />
 
 <a href="https://www.linkedin.com/in/itsadityakt/"><img src="assets/c_linkedin.svg" alt="LinkedIn" width="24%" /></a><a href="https://leetcode.com/u/_itsAdityaKt_/"><img src="assets/c_leetcode.svg" alt="LeetCode" width="24%" /></a><a href="mailto:aditya00447@gmail.com"><img src="assets/c_gmail.svg" alt="Gmail" width="24%" /></a><a href="https://itsadityakt.netlify.app/"><img src="assets/c_portfolio.svg" alt="Portfolio" width="24%" /></a>
 
