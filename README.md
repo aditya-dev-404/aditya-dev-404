@@ -21,6 +21,6 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=aditya-dev-404&label=PROFILE+VIEWS&color=1f2433&style=flat-square)
+![Profile Views](https://komarev.com/ghpvc/?username=aditya-dev-404&label=PROFILE+VIEWS&color=8b5cf6&style=for-the-badge)
 
 </div>
